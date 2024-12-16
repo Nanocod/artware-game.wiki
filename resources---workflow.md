@@ -1,11 +1,11 @@
-**# Fork the class repo**
+#Fork the class repo
 ***
 (creating your own copy on GitHub)
 No one will be pushing directly to our class repo, instead each of us will be developing on our own "forks" of the class project and submitting our contribution in the form of "pull requests". If you haven't already, create a fork by...
 
 click on the Fork icon on the top-right hand corner of this page. This should create a linked copy (aka fork) of this repo onto your account.
 
-**# clone your fork**
+# clone your fork
 
 ***
 ## (downloading a copy of your repo locally)
@@ -18,7 +18,7 @@ git clone YOUR_GIT_URL (replacing 'YOUR_GIT_URL' with your copied git URL).
 
 Then navigate into the project folder, cd artware-game
 
-**# setup remote upstream**
+# setup remote upstream
 ***
 ## (connecing your local repo to the class repo)
 Assuming you've got your terminal in the artware-game project folder, the next thing we need to setup is your project's "upstream". Because this project was cloned from your GitHub account, git knows that this local version on your computer is associated with a "remote" (online) version on your GitHub, this version is given the name "origin" by default. You can list all the associated remote versions of your project by running git remote -v which will display the names and URLs for all the remote versions. This will be the version that you "push" (aka upload) code to when you've made changes locally so that the rest of your collaborators (and myself) can check in on your progress and also so that you can later create Pull Requests (PRs) when you're ready to contribute your work back into the main class repo. But in order for you to "pull" (aka download and merge) changes from the class repo made by your collaborators you'll need to let git know where our project's main code lives (ie. the class repo). To do this...
