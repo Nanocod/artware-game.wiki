@@ -1,4 +1,4 @@
-#Fork the class repo
+# Fork the class repo
 ***
 (creating your own copy on GitHub)
 No one will be pushing directly to our class repo, instead each of us will be developing on our own "forks" of the class project and submitting our contribution in the form of "pull requests". If you haven't already, create a fork by...
