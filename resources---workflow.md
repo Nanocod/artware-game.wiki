@@ -46,3 +46,5 @@ Later when there are updates made to the class repo that you want to download an
 `git pull upstream main`
 
 which essentially means "pull" any changes made on the "main" branch of the "upstream" repo (ie the class repo) into my local project.
+
+<img width="547" alt="Screenshot 2024-12-17 at 09 11 07" src="https://github.com/user-attachments/assets/12d95bd7-6454-4408-aba8-be190a83ff01" />
