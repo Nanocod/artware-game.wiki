@@ -48,3 +48,14 @@ Later when there are updates made to the class repo that you want to download an
 which essentially means "pull" any changes made on the "main" branch of the "upstream" repo (ie the class repo) into my local project.
 
 <img width="547" alt="Screenshot 2024-12-17 at 09 11 07" src="https://github.com/user-attachments/assets/12d95bd7-6454-4408-aba8-be190a83ff01" />
+
+# committing changes
+***
+## commit changes to update your local repository (don't push to main aka "upstream" aka [Nanocod](https://github.com/Nanocod/artware-game.git) yet)
+in the terminal run `git commit -m "added Unity Project Folder`
+<img width="673" alt="Screenshot 2024-12-17 at 09 17 43" src="https://github.com/user-attachments/assets/088a98fb-4135-43f6-b2b6-762be1ec2f4f" />
+
+If you haven't yet, run `git add .` to add all untracked files
+
+Learn more about [git add](https://github.com/git-guides/git-add)
+ 
