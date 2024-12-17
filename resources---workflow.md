@@ -27,7 +27,9 @@ Because this project was cloned from your GitHub account, git knows that this lo
 
 You can list all the associated remote versions of your project by running 
 `git remote -v `
-which will display the names and URLs for all the remote versions. This will be the version that you "push" (aka upload) code to when you've made changes locally so that the rest of your collaborators (and myself) can check in on your progress and also so that you can later create Pull Requests (PRs) when you're ready to contribute your work back into the main class repo. But in order for you to "pull" (aka download and merge) changes from the class repo made by your collaborators you'll need to let git know where our project's main code lives (ie. the class repo). To do this...
+which will display the names and URLs for all the remote versions. 
+<img width="503" alt="Screenshot 2024-12-17 at 09 07 25" src="https://github.com/user-attachments/assets/32b4017b-7279-4b3f-98cc-f67898ab64f7" />
+This will be the version that you "push" (aka upload) code to when you've made changes locally so that the rest of your collaborators (and myself) can check in on your progress and also so that you can later create Pull Requests (PRs) when you're ready to contribute your work back into the main class repo. But in order for you to "pull" (aka download and merge) changes from the class repo made by your collaborators you'll need to let git know where our project's main code lives (ie. the class repo). To do this...
 
 run 
 `git remote add upstream https://github.com/Nanocod/artware-game.git` (that's the git URL to the class repo).
