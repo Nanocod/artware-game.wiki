@@ -29,6 +29,7 @@ You can list all the associated remote versions of your project by running
 `git remote -v `
 which will display the names and URLs for all the remote versions. 
 <img width="503" alt="Screenshot 2024-12-17 at 09 07 25" src="https://github.com/user-attachments/assets/32b4017b-7279-4b3f-98cc-f67898ab64f7" />
+
 This will be the version that you "push" (aka upload) code to when you've made changes locally so that the rest of your collaborators (and myself) can check in on your progress and also so that you can later create Pull Requests (PRs) when you're ready to contribute your work back into the main class repo. But in order for you to "pull" (aka download and merge) changes from the class repo made by your collaborators you'll need to let git know where our project's main code lives (ie. the class repo). To do this...
 
 run 
@@ -38,6 +39,10 @@ Now when you run
 `git remote -v` 
 you should see both your "origin" (your forked GitHub repo) as well as the "upstream" (the original class GitHub repo you just added) in your list of remote repositories. 
 
+<img width="500" alt="Screenshot 2024-12-17 at 09 10 09" src="https://github.com/user-attachments/assets/68c79a0c-da09-49ed-9129-ed7e914e5a2e" />
+
 Later when there are updates made to the class repo that you want to download and merge into your local repository you'll be able to run 
+
 `git pull upstream main`
+
 which essentially means "pull" any changes made on the "main" branch of the "upstream" repo (ie the class repo) into my local project.
