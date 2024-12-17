@@ -9,10 +9,11 @@ This Wiki contains a collection of notes, resources, and documentation.
 
 ***
 
-* [Workflow Setup](https://github.com/Nanocod/artware-game/wiki/resources---workflow)
-* [Running Unity Locally with Github](https://github.com/Nanocod/artware-game/wiki/Running-Unity-Locally)
+* [Running Unity Locally with Github](https://github.com/Nanocod/artware-game/wiki/Local-and-Remote-Unity-Collaboration)
+
+We are working in the GitHub Desktop app, but you can alternatively run in command line which is detailed in the following pages:
+* [Command Line Setup](https://github.com/Nanocod/artware-game/wiki/resources---workflow)
 * [Feature Branch Workflow](https://github.com/Nanocod/artware-game/wiki/%22feature-branch%22-workflow)
-* [Coding Style](https://github.com/Nanocod/artware-game/wiki/coding-style)
 
 
 
