@@ -1,17 +1,12 @@
-After creating a local clone of YOUR-USERNAME/artware-game, Create a "New Project" with Unity Hub. make sure the file path is saving this Unity Project in your Local Git Clone Folder. I named my Unity Project "artware game"
+Accept invitations to view the repository, push, and make changes.
 
-<img width="763" alt="Screenshot 2024-12-17 at 08 58 27" src="https://github.com/user-attachments/assets/17dac708-5e1a-4e6c-9188-f0951d47954d" />
+Go to desktop GitHub App. 
+* Clone [artware-game](https://github.com/Nanocod/artware-game)
 
-My git clone path:
-Documents/artware-game
+Open Unity Hub
+* Add > Add project from disk > locate where you saved the local repository on your computer and select the Unity Project folder "artware-unity"
+<img width="236" alt="Screenshot 2024-12-17 at 11 09 25" src="https://github.com/user-attachments/assets/c845cbef-c2a1-48b2-b6ce-f02a88467622" />
 
-My Unity Project path:
-Documents/artware-game/artware game
-<img width="333" alt="Screenshot 2024-12-17 at 09 03 20" src="https://github.com/user-attachments/assets/ee6b74e7-e0bb-4606-bc56-e0851fe56119" />
+Now, when you open Unity to edit the scene, your scene will be saved in different folders. If you want to edit someone's scene, select the scene to find edits.
 
-
-Initial commit after editing Unity
-
-commit to main
-push to origin (remote github repository)
-Check github and check YOUR-USERNAME/artware-game to check updates
+<img width="731" alt="Screenshot 2024-12-17 at 11 11 16" src="https://github.com/user-attachments/assets/55e88d65-eb73-402e-bf13-d73982b60947" />
