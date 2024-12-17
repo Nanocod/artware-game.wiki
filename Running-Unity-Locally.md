@@ -1,6 +1,6 @@
 Accept invitations to view the repository, push, and make changes.
 
-Go to desktop GitHub App. 
+Go (download) to the [GitHub Desktop App](https://github.com/apps/desktop). 
 * Clone [artware-game](https://github.com/Nanocod/artware-game)
 
 Open Unity Hub
